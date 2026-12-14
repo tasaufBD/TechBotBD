@@ -111,6 +111,17 @@ def classify_intent(query: str, *, extra_brands: Iterable[str] = ()) -> Intent:
     return Intent.SEARCH
 
 
+def names_one_product(query: str, *, extra_brands: Iterable[str] = ()) -> bool:
+    """True if the message points at a single specific product ("iphone 17 pro", "a55").
+
+    A model token ("a55") or a brand plus a model number ("iphone 15") does; a brand or
+    a category alone does not.
+    """
+    tokens = normalize_tokens(query)
+    brands, _ = find_brands(tokens, tuple(extra_brands))
+    return any(is_model_token(t) for t in tokens) or (bool(brands) and _has_model_number(tokens))
+
+
 # ---------------------------------------------------------------------------
 # Helpers
 # ---------------------------------------------------------------------------

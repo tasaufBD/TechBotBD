@@ -53,6 +53,10 @@ class TestPriceNotInvented:
 
     def test_model_number_does_not_steal_the_real_ceiling(self):
         assert price("rtx 4060 laptop under 100000") == (None, 100_000)
+        # These model numbers are large enough to pass for a price if the guard is missing.
+        assert price("rtx 5070 laptop under 100000") == (None, 100_000)
+        assert price("dell latitude 7440 under 90k") == (None, 90_000)
+        assert price("thinkpad 14440 gen") == (None, None)
         assert price("dell inspiron 15 3530 under 70k") == (None, 70_000)
 
 
@@ -187,9 +191,25 @@ class TestSpecs:
         assert c.min_ram_gb == 16
         assert SpecPriority.RAM not in c.priorities
 
-    def test_unlabelled_gb_is_ignored(self):
-        c = extract_constraints("laptop 16gb 512gb")
+    def test_unlabelled_small_gb_is_ambiguous_and_ignored(self):
+        c = extract_constraints("laptop 16gb")
         assert (c.min_ram_gb, c.min_storage_gb) == (None, None)
+
+    @pytest.mark.parametrize(
+        ("query", "expected"),
+        [
+            ("laptop 16gb 512gb", 512),
+            ("128gb phone", 128),
+            ("1tb laptop", 1024),
+            ("phone 256 gb", 256),
+        ],
+    )
+    def test_unlabelled_large_amounts_can_only_be_storage(self, query, expected):
+        assert extract_constraints(query).min_storage_gb == expected
+
+    def test_unlabelled_amount_before_a_ram_label_is_not_storage(self):
+        c = extract_constraints("laptop 128 gb ram")
+        assert (c.min_ram_gb, c.min_storage_gb) == (128, None)
 
     @pytest.mark.parametrize(
         ("query", "expected"),

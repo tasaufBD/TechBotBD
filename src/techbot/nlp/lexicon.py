@@ -256,3 +256,26 @@ SPEC_QUESTION_CONCEPTS = frozenset(
     {"battery", "camera", "ram", "storage", "display", "processor", "price"}
 )
 SOCIAL_CONCEPTS = frozenset({"hello", "thanks", "bye", "help"})
+
+# ---------------------------------------------------------------------------
+# Topic detection and follow-ups
+# ---------------------------------------------------------------------------
+
+# Words that show a message is about gadgets even when no filter could be extracted
+# ("something for video editing"). Without any of these, and without a brand, spec or
+# use case, a message is treated as off-topic instead of returning random products.
+TOPIC_TERMS = frozenset({
+    "editing", "programming", "coding", "video", "design", "designer", "browsing",
+    "streaming", "travel", "kids", "developer", "engineering", "architecture",
+    "rendering", "cad", "study", "work", "business", "photo", "selfie", "performance",
+    "fast", "speed", "slim", "thin", "touchscreen", "touch", "oled", "amoled",
+    "charging", "5g", "fingerprint", "waterproof", "dual", "sim", "heavy", "premium",
+    "device", "gadget", "gadgets", "latest",
+    "new", "reliable", "durable", "powerful", "smooth", "lag",
+})
+
+# Words that ask for more or different results from the same search.
+FOLLOW_UP_TERMS = frozenset({
+    "more", "another", "other", "others", "else", "alternative", "alternatives",
+    "similar", "next", "আরও", "আরো", "অন্য", "অন্যগুলো",
+})

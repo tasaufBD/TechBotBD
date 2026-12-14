@@ -34,6 +34,9 @@ _RAM = re.compile(
     r"\b(\d{1,3}) gb ram\b"
     r"|\bram (\d{1,3})(?: gb)?(?! (?:gb )?(?:ssd|hdd|storage|rom|nvme))\b"
 )
+# RAM is never measured in terabytes and is rarely 128 GB or more, so an unlabelled
+# "1tb" or "256 gb" can only be storage. An unlabelled "16 gb" stays ambiguous.
+_UNLABELLED_STORAGE = re.compile(rf"\b({_NUM}) (tb|gb)\b(?! (?:ram|memory))")
 _STORAGE = re.compile(
     rf"\b({_NUM}) (gb|tb) (?:ssd|hdd|storage|rom|nvme)\b"
     rf"|\b(?:storage|ssd|rom|nvme) ({_NUM}) (gb|tb)\b"
@@ -331,6 +334,10 @@ def _extract_min_storage(text: str) -> int | None:
         number = float(match[1] or match[3])
         unit = match[2] or match[4]
         values.append(int(round(number * (1024 if unit == "tb" else 1))))
+    for match in _UNLABELLED_STORAGE.finditer(text):
+        number = float(match[1])
+        if match[2] == "tb" or number >= 128:
+            values.append(int(round(number * (1024 if match[2] == "tb" else 1))))
     values = [v for v in values if 16 <= v <= 16_384]
     return max(values) if values else None
 

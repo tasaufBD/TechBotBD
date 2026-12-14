@@ -50,6 +50,15 @@ SUBCATEGORY_SHEETS = {
     "Lightweight Laptop": ("laptop", "lightweight_laptop"),
 }
 
+# The workbook's "Gaming Laptop" sheet lists only 11 high-end models, but the catalog has
+# many more laptops sold as gaming machines (Victus, LOQ, TUF, ...). A name-keyword rule labels
+# them too, so "gaming laptop under 100k" can find them. Disable with
+# --no-heuristic-labels to use the workbook labels only.
+_GAMING_NAME = re.compile(
+    r"gaming|\b(?:tuf|loq|nitro|victus|legion|rog|omen|predator|alienware|aorus|katana|"
+    r"cyborg|raider|stealth|vector|thunderobot|rebel|msi thin)\b",
+    re.IGNORECASE,
+)
 _BRAND_BY_LOWER = {brand.lower(): brand for brand in BRANDS}
 _CAMERA_MP = re.compile(r"(\d+)\s*MP", re.IGNORECASE)
 
@@ -147,6 +156,20 @@ def assign_subcategories(
     return frame
 
 
+def add_heuristic_gaming_labels(frame: pd.DataFrame, report: BuildReport) -> pd.DataFrame:
+    """Label unlabelled laptops as gaming when the product name says so.
+
+    Name keywords only: a discrete GPU alone also appears on creator and workstation
+    laptops, so it would mislabel some of them.
+    """
+    plain = (frame["category"] == "laptop") & (frame["sub_category"] == "laptop")
+    added = plain & frame["name"].astype(str).str.contains(_GAMING_NAME)
+    report.add("gaming laptops labelled by name keywords", int(added.sum()))
+    frame = frame.copy()
+    frame.loc[added, "sub_category"] = "gaming_laptop"
+    return frame
+
+
 def validate(frame: pd.DataFrame) -> list[str]:
     problems: list[str] = []
     unknown = set(frame["category"]) - set(CATEGORIES)
@@ -165,7 +188,15 @@ def validate(frame: pd.DataFrame) -> list[str]:
     return problems
 
 
-def build(laptops: Path, phones: Path, workbook: Path, out: Path, report_path: Path) -> int:
+def build(
+    laptops: Path,
+    phones: Path,
+    workbook: Path,
+    out: Path,
+    report_path: Path,
+    *,
+    heuristic_labels: bool = True,
+) -> int:
     report = BuildReport()
     names = load_subcategory_names(workbook)
 
@@ -173,6 +204,9 @@ def build(laptops: Path, phones: Path, workbook: Path, out: Path, report_path: P
     laptop_frame = process_laptops(laptops, report)
     merged = pd.concat([phone_frame, laptop_frame], ignore_index=True)
     merged = assign_subcategories(merged, names, report)
+    if heuristic_labels:
+        merged = add_heuristic_gaming_labels(merged, report)
+    report.add("final gaming_laptop count", int((merged["sub_category"] == "gaming_laptop").sum()))
     catalog = normalize_catalog(merged)
 
     report.add("total products", len(catalog))
@@ -203,10 +237,22 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--workbook", type=Path, default=ROOT / "data/raw/categories.xlsx")
     parser.add_argument("--out", type=Path, default=ROOT / "data/processed/products.csv")
     parser.add_argument("--report", type=Path, default=ROOT / "data/processed/cleaning_report.md")
+    parser.add_argument(
+        "--no-heuristic-labels",
+        action="store_true",
+        help="use only the workbook's sub-category lists, without the name/GPU rules",
+    )
     args = parser.parse_args(argv)
 
     logging.basicConfig(level=logging.INFO, format="%(message)s")
-    return build(args.laptops, args.phones, args.workbook, args.out, args.report)
+    return build(
+        args.laptops,
+        args.phones,
+        args.workbook,
+        args.out,
+        args.report,
+        heuristic_labels=not args.no_heuristic_labels,
+    )
 
 
 if __name__ == "__main__":

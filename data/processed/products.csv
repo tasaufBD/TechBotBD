@@ -142,7 +142,7 @@ Vivo Y21d,smartphone,smartphone,Vivo,18490,Helio G85,,6,128,128,,,6.5,5000,50,ht
 Realme P3 Lite,smartphone,smartphone,Realme,19990,Dimensity 6300,,6,128,128,,,6.67,5000,50,https://dazzle.com.bd/categories/phones,Dazzle
 Oppo A6i,smartphone,smartphone,Oppo,17990,Dimensity 7025,,6,128,128,,,6.7,5000,50,https://dazzle.com.bd/categories/phones,Dazzle
 Google Pixel 6 Pro,smartphone,smartphone,Google,36990,Tensor G1,,12,128/256,256,,,6.7,5000,50,https://dazzle.com.bd/categories/phones,Dazzle
-Acer ALG Gaming-AL15G-53,laptop,laptop,Acer,110000,Core i5,13th (Intel),16,1TB SSD,1024,Nvidia RTX 3050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Acer ALG Gaming-AL15G-53,laptop,gaming_laptop,Acer,110000,Core i5,13th (Intel),16,1TB SSD,1024,Nvidia RTX 3050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Acer Aspire 15 AS15-42,laptop,laptop,Acer,56500,Ryzen 3,Ryzen,8,512GB SSD,512,AMD Radeon Graphics,Shared,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Acer Aspire 15 AS15-42,laptop,laptop,Acer,66000,Ryzen 5,Ryzen,8,512GB SSD,512,AMD Radeon Graphics,Shared,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Acer Aspire 3 A324-31,laptop,laptop,Acer,46000,Core N100,12th Standard (Intel),8,512GB SSD,512,Intel UHD Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
@@ -198,28 +198,28 @@ ASUS ExpertBook B5 B5302CEA,laptop,laptop,Asus,82500,Core i5,11th (Intel),8,512G
 ASUS ProArt StudioBook 16 H5600QM,laptop,laptop,Asus,232000,Ryzen 7,Ryzen,16,1TB SSD,1024,Nvidia RTX 3060 Graphics,6GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 ASUS ProArt StudioBook 16 H5600QM,laptop,laptop,Asus,258000,Ryzen 9,Ryzen,32,1TB SSD,1024,Nvidia RTX 3060 Graphics,6GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 ASUS ProArt StudioBook 16 H5600QR,laptop,laptop,Asus,298000,Ryzen 9,Ryzen,32,1TB SSD,1024,Nvidia RTX 3070 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-ASUS ROG Strix G16 G614JU,laptop,laptop,Asus,170000,Core i5,13th (Intel),16,512GB SSD,512,Nvidia RTX 4050 Graphics,6GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Asus ROG Strix G16 G614PH,laptop,laptop,Asus,240000,Ryzen 9,Ryzen,16,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Asus ROG Strix G16 G614PP,laptop,laptop,Asus,302000,Ryzen 9,Ryzen,16,1TB SSD,1024,Nvidia RTX 5070 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Asus ROG Strix G16 G614PP,laptop,laptop,Asus,332000,Ryzen 9,Ryzen,32,1TB SSD,1024,Nvidia RTX 5070 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-ASUS ROG Strix G16 G615LP,laptop,laptop,Asus,377000,Core Ultra 9,Ultra,32,1TB SSD,1024,Nvidia RTX 5070 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-ASUS ROG Strix SCAR 18 G835LX Series 2,laptop,laptop,Asus,649990,Core Ultra 9,Ultra,64,1TB SSD,1024,Nvidia RTX 5090 Graphics,24GB,18.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Asus ROG Zephyrus G14 GA403WP,laptop,laptop,Asus,428000,Ryzen AI 9,Ryzen,32,2TB SSD,2048,Nvidia RTX 5070 Graphics,8GB,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Asus ROG Zephyrus G16 GU605CR Series 2,laptop,laptop,Asus,490000,Core Ultra 9,Ultra,32,1TB SSD,1024,Nvidia RTX 5070 Ti Graphics,12GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-ASUS TUF Gaming A14 FA401UH,laptop,laptop,Asus,192000,Ryzen 7,Ryzen,16,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-ASUS TUF Gaming A15 FA506NCG,laptop,laptop,Asus,119000,Ryzen 7,Ryzen,8,512GB SSD,512,Nvidia RTX 3050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Asus TUF Gaming A15 FA506NCQ,laptop,laptop,Asus,124000,Ryzen 7,Ryzen,16,512GB SSD,512,Nvidia RTX 3050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-ASUS TUF Gaming A16 FA607NUG,laptop,laptop,Asus,154000,Ryzen 7,Ryzen,16,1TB SSD,1024,Nvidia RTX 4050 Graphics,6GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-ASUS TUF Gaming A16 FA607NUQ,laptop,laptop,Asus,159000,Ryzen 7,Ryzen,16,512GB SSD,512,Nvidia RTX 4050 Graphics,6GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-ASUS TUF Gaming A16 FA608UH,laptop,laptop,Asus,205000,Ryzen 7,Ryzen,16,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-ASUS TUF Gaming A16 FA608UM,laptop,laptop,Asus,192000,Ryzen 7,Ryzen,16,512GB SSD,512,Nvidia RTX 5060 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-ASUS TUF Gaming F16 FX607VB Series 2,laptop,laptop,Asus,115900,Core 5,Core Series 2,8,512GB SSD,512,Nvidia RTX 3050A Graphics,4GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-ASUS TUF Gaming F16 FX608JH,laptop,laptop,Asus,170000,Core i5,13th (Intel),16,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Asus TUF Gaming F16 FX608JHI,laptop,laptop,Asus,220000,Core i7,14th (Intel),16,1TB SSD,1024,Nvidia RTX 5050 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Asus TUF Gaming F16 FX608JMI,laptop,laptop,Asus,252000,Core i7,14th (Intel),16,1TB SSD,1024,Nvidia RTX 5060 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-ASUS TUF Gaming F16 FX608JMR,laptop,laptop,Asus,252000,Core i7,14th (Intel),16,1TB SSD,1024,Nvidia RTX 5060 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Asus TUF Gaming F16 FX608JPR,laptop,laptop,Asus,313000,Core i7,14th (Intel),32,1TB SSD,1024,Nvidia RTX 5070 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Asus TUF Gaming F16 FX608JPR,laptop,laptop,Asus,282000,Core i7,14th (Intel),16,1TB SSD,1024,Nvidia RTX 5070 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+ASUS ROG Strix G16 G614JU,laptop,gaming_laptop,Asus,170000,Core i5,13th (Intel),16,512GB SSD,512,Nvidia RTX 4050 Graphics,6GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Asus ROG Strix G16 G614PH,laptop,gaming_laptop,Asus,240000,Ryzen 9,Ryzen,16,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Asus ROG Strix G16 G614PP,laptop,gaming_laptop,Asus,302000,Ryzen 9,Ryzen,16,1TB SSD,1024,Nvidia RTX 5070 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Asus ROG Strix G16 G614PP,laptop,gaming_laptop,Asus,332000,Ryzen 9,Ryzen,32,1TB SSD,1024,Nvidia RTX 5070 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+ASUS ROG Strix G16 G615LP,laptop,gaming_laptop,Asus,377000,Core Ultra 9,Ultra,32,1TB SSD,1024,Nvidia RTX 5070 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+ASUS ROG Strix SCAR 18 G835LX Series 2,laptop,gaming_laptop,Asus,649990,Core Ultra 9,Ultra,64,1TB SSD,1024,Nvidia RTX 5090 Graphics,24GB,18.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Asus ROG Zephyrus G14 GA403WP,laptop,gaming_laptop,Asus,428000,Ryzen AI 9,Ryzen,32,2TB SSD,2048,Nvidia RTX 5070 Graphics,8GB,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Asus ROG Zephyrus G16 GU605CR Series 2,laptop,gaming_laptop,Asus,490000,Core Ultra 9,Ultra,32,1TB SSD,1024,Nvidia RTX 5070 Ti Graphics,12GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+ASUS TUF Gaming A14 FA401UH,laptop,gaming_laptop,Asus,192000,Ryzen 7,Ryzen,16,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+ASUS TUF Gaming A15 FA506NCG,laptop,gaming_laptop,Asus,119000,Ryzen 7,Ryzen,8,512GB SSD,512,Nvidia RTX 3050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Asus TUF Gaming A15 FA506NCQ,laptop,gaming_laptop,Asus,124000,Ryzen 7,Ryzen,16,512GB SSD,512,Nvidia RTX 3050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+ASUS TUF Gaming A16 FA607NUG,laptop,gaming_laptop,Asus,154000,Ryzen 7,Ryzen,16,1TB SSD,1024,Nvidia RTX 4050 Graphics,6GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+ASUS TUF Gaming A16 FA607NUQ,laptop,gaming_laptop,Asus,159000,Ryzen 7,Ryzen,16,512GB SSD,512,Nvidia RTX 4050 Graphics,6GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+ASUS TUF Gaming A16 FA608UH,laptop,gaming_laptop,Asus,205000,Ryzen 7,Ryzen,16,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+ASUS TUF Gaming A16 FA608UM,laptop,gaming_laptop,Asus,192000,Ryzen 7,Ryzen,16,512GB SSD,512,Nvidia RTX 5060 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+ASUS TUF Gaming F16 FX607VB Series 2,laptop,gaming_laptop,Asus,115900,Core 5,Core Series 2,8,512GB SSD,512,Nvidia RTX 3050A Graphics,4GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+ASUS TUF Gaming F16 FX608JH,laptop,gaming_laptop,Asus,170000,Core i5,13th (Intel),16,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Asus TUF Gaming F16 FX608JHI,laptop,gaming_laptop,Asus,220000,Core i7,14th (Intel),16,1TB SSD,1024,Nvidia RTX 5050 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Asus TUF Gaming F16 FX608JMI,laptop,gaming_laptop,Asus,252000,Core i7,14th (Intel),16,1TB SSD,1024,Nvidia RTX 5060 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+ASUS TUF Gaming F16 FX608JMR,laptop,gaming_laptop,Asus,252000,Core i7,14th (Intel),16,1TB SSD,1024,Nvidia RTX 5060 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Asus TUF Gaming F16 FX608JPR,laptop,gaming_laptop,Asus,313000,Core i7,14th (Intel),32,1TB SSD,1024,Nvidia RTX 5070 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Asus TUF Gaming F16 FX608JPR,laptop,gaming_laptop,Asus,282000,Core i7,14th (Intel),16,1TB SSD,1024,Nvidia RTX 5070 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Asus V16 V3607VH Series 2,laptop,laptop,Asus,144000,Core 5,Core Series 2,16,1TB SSD,1024,Nvidia RTX 5050 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Asus V16 V3607VH Series 2,laptop,laptop,Asus,184000,Core 7,Core Series 2,16,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Asus VivoBook 14,laptop,laptop,Asus,112000,Ryzen AI 5,Ryzen,16,512GB SSD,512,AMD Radeon 820M Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
@@ -273,10 +273,10 @@ Dell Latitude 14 5450 Series 1,laptop,laptop,Dell,129500,Core Ultra 5,Ultra,8,51
 Dell Pro 14 PC14250 Series 2,laptop,laptop,Dell,97500,Core Ultra 5,Ultra,8,512GB SSD,512,Intel Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Gigabyte AERO X16 1TH,laptop,laptop,Gigabyte,185000,Ryzen AI 7,Ryzen,16,1TB SSD,1024,Nvidia RTX 5050 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Gigabyte AERO X16 1VH,laptop,laptop,Gigabyte,185000,Ryzen AI 7,Ryzen,16,1TB SSD,1024,Nvidia RTX 5060 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Gigabyte Gaming A16 CMH,laptop,laptop,Gigabyte,144000,Core i7,13th (Intel),16,1TB SSD,1024,Nvidia RTX 4050 Graphics,6GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Gigabyte Gaming A16 CMH,laptop,laptop,Gigabyte,189000,Core i7,13th (Intel),16,1TB SSD,1024,Nvidia RTX 5070 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Gigabyte Gaming G6 MF,laptop,laptop,Gigabyte,132000,Core i7,13th (Intel),16,512GB SSD,512,Nvidia RTX 4050 Graphics,6GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Gigabyte Gaming G6 MF,laptop,laptop,Gigabyte,134000,Core i7,13th (Intel),16,512GB SSD,512,Nvidia RTX 4050 Graphics,6GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Gigabyte Gaming A16 CMH,laptop,gaming_laptop,Gigabyte,144000,Core i7,13th (Intel),16,1TB SSD,1024,Nvidia RTX 4050 Graphics,6GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Gigabyte Gaming A16 CMH,laptop,gaming_laptop,Gigabyte,189000,Core i7,13th (Intel),16,1TB SSD,1024,Nvidia RTX 5070 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Gigabyte Gaming G6 MF,laptop,gaming_laptop,Gigabyte,132000,Core i7,13th (Intel),16,512GB SSD,512,Nvidia RTX 4050 Graphics,6GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Gigabyte Gaming G6 MF,laptop,gaming_laptop,Gigabyte,134000,Core i7,13th (Intel),16,512GB SSD,512,Nvidia RTX 4050 Graphics,6GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 HP 14-ep0134TU,laptop,laptop,HP,98500,Core i7,13th (Intel),16,512GB SSD,512,Intel Iris Xe Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 HP 14-ep0408TU,laptop,laptop,HP,84900,Core i5,13th (Intel),16,512GB SSD,512,Intel Iris Xe Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 HP 14-ep0426TU,laptop,laptop,HP,80500,Core i5,13th (Intel),8,512GB SSD,512,Intel Iris Xe Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
@@ -291,7 +291,7 @@ HP 15-fr0077TU,laptop,laptop,HP,88800,Core i5,13th (Intel),16,512GB SSD,512,Inte
 Hp EliteBook 640 G11 Series 1,laptop,laptop,HP,106000,Core Ultra 5,Ultra,8,512GB SSD,512,Intel Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 HP Elitebook 840 G11 Series 1,laptop,laptop,HP,145000,Core Ultra 5,Ultra,16,512GB SSD,512,Intel Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 HP Elitebook 840 G11 Series 1,laptop,laptop,HP,175000,Core Ultra 7,Ultra,16,512GB SSD,512,Intel Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-HP OMEN Gaming 16-am0333TX,laptop,laptop,HP,336000,Core i9,14th (Intel),32,1TB SSD,1024,Nvidia RTX 5070 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+HP OMEN Gaming 16-am0333TX,laptop,gaming_laptop,HP,336000,Core i9,14th (Intel),32,1TB SSD,1024,Nvidia RTX 5070 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 HP OmniBook 5 Flip x360 2-in-1 14-fp0134TU,laptop,laptop,HP,154000,Core 7,Core Series 1,24,1TB SSD,1024,Intel Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 HP OmniBook 5 Flip x360 2-in-1 14-fp0136TU,laptop,laptop,HP,107900,Core i5,13th (Intel),16,1TB SSD,1024,Intel Iris Xe Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 HP OmniBook Ultra Flip x360 14-fh0104TU AI,laptop,laptop,HP,229000,Core Ultra 7,Ultra,16,1TB SSD,1024,Intel Arc 140V Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
@@ -299,12 +299,12 @@ HP ProBook 440 G11 Series 1,laptop,laptop,HP,96500,Core Ultra 5,Ultra,8,512GB SS
 HP ProBook 440 G11 Series 1,laptop,laptop,HP,135000,Core Ultra 7,Ultra,8,512GB SSD,512,Intel Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 HP ProBook 460 G11 Series 1,laptop,laptop,HP,129500,Core Ultra 7,Ultra,8,512GB SSD,512,Intel Arc Graphics,Shared,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 HP ProBook 460 G11 Series 1,laptop,laptop,HP,116000,Core Ultra 5,Ultra,8,512GB SSD,512,Intel Arc Graphics,Shared,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-HP Victus Gaming 15-fa1393TX,laptop,laptop,HP,110900,Core i5,13th (Intel),8,512GB SSD,512,Nvidia RTX 2050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-HP Victus Gaming 15-fa2276TX,laptop,laptop,HP,128000,Core i5,13th (Intel),8,512GB SSD,512,Nvidia RTX 3050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-HP Victus Gaming 15-fb1054AX,laptop,laptop,HP,95500,Ryzen 5,Ryzen,8,512GB SSD,512,Nvidia RTX 2050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-HP Victus Gaming 15-fb3166AX,laptop,laptop,HP,106500,Ryzen 5,Ryzen,8,512GB SSD,512,Nvidia RTX 2050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-HP Victus Gaming 15-fb3167AX,laptop,laptop,HP,106500,Ryzen 5,Ryzen,8,512GB SSD,512,Nvidia RTX 2050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-HP Victus Gaming 15-fb3180AX,laptop,laptop,HP,132500,Ryzen 7,Ryzen,8,1TB SSD,1024,Nvidia RTX 3050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+HP Victus Gaming 15-fa1393TX,laptop,gaming_laptop,HP,110900,Core i5,13th (Intel),8,512GB SSD,512,Nvidia RTX 2050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+HP Victus Gaming 15-fa2276TX,laptop,gaming_laptop,HP,128000,Core i5,13th (Intel),8,512GB SSD,512,Nvidia RTX 3050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+HP Victus Gaming 15-fb1054AX,laptop,gaming_laptop,HP,95500,Ryzen 5,Ryzen,8,512GB SSD,512,Nvidia RTX 2050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+HP Victus Gaming 15-fb3166AX,laptop,gaming_laptop,HP,106500,Ryzen 5,Ryzen,8,512GB SSD,512,Nvidia RTX 2050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+HP Victus Gaming 15-fb3167AX,laptop,gaming_laptop,HP,106500,Ryzen 5,Ryzen,8,512GB SSD,512,Nvidia RTX 2050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+HP Victus Gaming 15-fb3180AX,laptop,gaming_laptop,HP,132500,Ryzen 7,Ryzen,8,1TB SSD,1024,Nvidia RTX 3050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Lenovo IdeaPad 1 14IJL7,laptop,laptop,Lenovo,38800,Intel Celeron,Celeron Series,8,512GB SSD,512,Intel UHD Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Lenovo IdeaPad 1 15AMN7,laptop,laptop,Lenovo,41500,AMD Athlon,Athlon Series,8,256GB SSD,256,AMD Radeon 610M Graphics,Shared,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Lenovo IdeaPad 5 2 in 1 14AKP10,laptop,laptop,Lenovo,115000,Ryzen AI 5,Ryzen,16,512GB SSD,512,AMD Radeon 840M Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
@@ -353,22 +353,22 @@ Lenovo IdeaPad Slim 5 15ARP10,laptop,laptop,Lenovo,173000,Ryzen 7,Ryzen,32,1TB S
 Lenovo IdeaPad Slim 5 16AHP10,laptop,laptop,Lenovo,162000,Ryzen 7,Ryzen,32,1TB SSD,1024,AMD Radeon 780M Graphics,Shared,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Lenovo Legion 5 15AKP10,laptop,gaming_laptop,Lenovo,240000,Ryzen AI 7,Ryzen,32,512GB SSD,512,Nvidia RTX 5060 Graphics,8GB,15.1,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Lenovo Legion 5 15AKP10 AMD,laptop,gaming_laptop,Lenovo,270000,Ryzen AI 7,Ryzen,32,512GB SSD,512,NVIDIA Geforce RTX 5070 Graphics,8GB,15.1,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Lenovo Legion 5 Gaming 15IRX10,laptop,laptop,Lenovo,197500,Core i7,14th (Intel),24,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,15.1,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Lenovo Legion 5 Gaming 15IRX10,laptop,laptop,Lenovo,243500,Core i7,14th (Intel),24,512GB SSD,512,Nvidia RTX 5070 Graphics,8GB,15.1,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Lenovo Legion 5 Gaming 15IRX10,laptop,laptop,Lenovo,272500,Core i9,14th (Intel),24,512GB SSD,512,Nvidia RTX 5070 Graphics,8GB,15.1,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Lenovo Legion 5 Gaming 15IRX10,laptop,laptop,Lenovo,200500,Core i7,14th (Intel),24,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,15.1,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Lenovo Legion 5 Gaming 15IRX10,laptop,gaming_laptop,Lenovo,197500,Core i7,14th (Intel),24,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,15.1,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Lenovo Legion 5 Gaming 15IRX10,laptop,gaming_laptop,Lenovo,243500,Core i7,14th (Intel),24,512GB SSD,512,Nvidia RTX 5070 Graphics,8GB,15.1,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Lenovo Legion 5 Gaming 15IRX10,laptop,gaming_laptop,Lenovo,272500,Core i9,14th (Intel),24,512GB SSD,512,Nvidia RTX 5070 Graphics,8GB,15.1,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Lenovo Legion 5 Gaming 15IRX10,laptop,gaming_laptop,Lenovo,200500,Core i7,14th (Intel),24,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,15.1,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Lenovo Legion Pro 5 16ADR10,laptop,gaming_laptop,Lenovo,235000,Ryzen 7,Ryzen,32,1TB SSD,1024,NVIDIA GeForce RTX 5060 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Lenovo Legion Pro 5 16ADR10,laptop,gaming_laptop,Lenovo,240000,Ryzen 7,Ryzen,24,1TB SSD,1024,NVIDIA GeForce RTX 5060 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Lenovo LOQ 15AHP10,laptop,laptop,Lenovo,165000,Ryzen 7,Ryzen,16,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Lenovo LOQ 15AHP10,laptop,laptop,Lenovo,168000,Ryzen 5,Ryzen,16,1TB SSD,1024,Nvidia RTX 5050 Graphics,8GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Lenovo LOQ 15AHP10,laptop,laptop,Lenovo,172000,Ryzen 7,Ryzen,16,1TB SSD,1024,Nvidia RTX 5050 Graphics,8GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Lenovo LOQ 15AHP9,laptop,laptop,Lenovo,138000,Ryzen 5,Ryzen,16,512GB SSD,512,Nvidia RTX 3050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Lenovo LOQ 15AHP9,laptop,laptop,Lenovo,142000,Ryzen 5,Ryzen,16,512GB SSD,512,Nvidia RTX 4050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Lenovo LOQ Gaming 15IAX9,laptop,laptop,Lenovo,107000,Core i5,12th (Intel),16,512GB SSD,512,Nvidia RTX 2050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Lenovo LOQ Gaming 15IAX9E,laptop,laptop,Lenovo,121500,Core i5,12th (Intel),16,512GB SSD,512,Nvidia RTX 3050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Lenovo LOQ Gaming 15IAX9E,laptop,laptop,Lenovo,96000,Core i5,12th (Intel),12,512GB SSD,512,Nvidia RTX 2050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Lenovo LOQ Gaming 15IRX9,laptop,laptop,Lenovo,135500,Core i5,13th (Intel),24,512GB SSD,512,Nvidia RTX 3050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-Lenovo LOQ Gaming 15IRX9,laptop,laptop,Lenovo,145000,Core i7,13th (Intel),24,512GB SSD,512,Nvidia RTX 3050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Lenovo LOQ 15AHP10,laptop,gaming_laptop,Lenovo,165000,Ryzen 7,Ryzen,16,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Lenovo LOQ 15AHP10,laptop,gaming_laptop,Lenovo,168000,Ryzen 5,Ryzen,16,1TB SSD,1024,Nvidia RTX 5050 Graphics,8GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Lenovo LOQ 15AHP10,laptop,gaming_laptop,Lenovo,172000,Ryzen 7,Ryzen,16,1TB SSD,1024,Nvidia RTX 5050 Graphics,8GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Lenovo LOQ 15AHP9,laptop,gaming_laptop,Lenovo,138000,Ryzen 5,Ryzen,16,512GB SSD,512,Nvidia RTX 3050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Lenovo LOQ 15AHP9,laptop,gaming_laptop,Lenovo,142000,Ryzen 5,Ryzen,16,512GB SSD,512,Nvidia RTX 4050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Lenovo LOQ Gaming 15IAX9,laptop,gaming_laptop,Lenovo,107000,Core i5,12th (Intel),16,512GB SSD,512,Nvidia RTX 2050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Lenovo LOQ Gaming 15IAX9E,laptop,gaming_laptop,Lenovo,121500,Core i5,12th (Intel),16,512GB SSD,512,Nvidia RTX 3050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Lenovo LOQ Gaming 15IAX9E,laptop,gaming_laptop,Lenovo,96000,Core i5,12th (Intel),12,512GB SSD,512,Nvidia RTX 2050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Lenovo LOQ Gaming 15IRX9,laptop,gaming_laptop,Lenovo,135500,Core i5,13th (Intel),24,512GB SSD,512,Nvidia RTX 3050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+Lenovo LOQ Gaming 15IRX9,laptop,gaming_laptop,Lenovo,145000,Core i7,13th (Intel),24,512GB SSD,512,Nvidia RTX 3050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Lenovo ThinkPad E14,laptop,laptop,Lenovo,98000,Core Ultra 5,Ultra,8,512GB SSD,512,Intel Arc Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Lenovo ThinkPad E14 Gen 7 Series 2,laptop,laptop,Lenovo,110000,Core Ultra 5,Ultra,8,512GB SSD,512,Intel Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Lenovo Yoga 7 2 in 1 14ILL10 Series 2,laptop,laptop,Lenovo,178000,Core Ultra 5,Ultra,32,1TB SSD,1024,Intel Arc 130V Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
@@ -389,9 +389,9 @@ Microsoft Surface Laptop 7,laptop,laptop,Microsoft,184000,Snapdragon X Plus,Snap
 Microsoft Surface Laptop 7,laptop,laptop,Microsoft,179000,Core Ultra 5,Ultra,16,256GB SSD,256,Intel Arc 130V Graphics,Shared,13.8,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Microsoft Surface Laptop 7 Copilot+ PC,laptop,laptop,Microsoft,184000,Snapdragon X Plus,Snapdragon X Series,16,512GB SSD,512,Qualcomm Adreno Graphics,Shared,13.8,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Microsoft Surface Laptop 7 Copilot+ PC,laptop,laptop,Microsoft,199000,Snapdragon X Elite,Snapdragon X Series,16,512GB SSD,512,Qualcomm Adreno Graphics,Shared,13.8,0,0,https://www.ryans.com/category/all-laptop,Ryans
-MSI Cyborg 15 A13UC,laptop,laptop,MSI,98900,Core i5,13th (Intel),8,512GB SSD,512,Nvidia RTX 3050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-MSI Cyborg 15 A13VE,laptop,laptop,MSI,115900,Core i5,13th (Intel),8,512GB SSD,512,Nvidia RTX 4050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-MSI Cyborg 15 B2RWEKG Series 2,laptop,laptop,MSI,159900,Core 5,Core Series 2,16,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+MSI Cyborg 15 A13UC,laptop,gaming_laptop,MSI,98900,Core i5,13th (Intel),8,512GB SSD,512,Nvidia RTX 3050 Graphics,4GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+MSI Cyborg 15 A13VE,laptop,gaming_laptop,MSI,115900,Core i5,13th (Intel),8,512GB SSD,512,Nvidia RTX 4050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+MSI Cyborg 15 B2RWEKG Series 2,laptop,gaming_laptop,MSI,159900,Core 5,Core Series 2,16,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
 MSI Katana 15 HX B14WFK,laptop,gaming_laptop,MSI,188900,Core i7,14th (Intel),16,512GB SSD,512,Nvidia RTX 5060 Graphics,8GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
 MSI Katana 15 HX B14WGK,laptop,gaming_laptop,MSI,221900,Core i7,14th (Intel),16,512GB SSD,512,Nvidia RTX 5070 Graphics,8GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
 MSI Modern 14 F13MG,laptop,laptop,MSI,68500,Core i5,13th (Intel),8,512GB SSD,512,Intel Iris Xe Graphics,Shared,14.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
@@ -401,8 +401,8 @@ MSI Modern 15 F1MG Series 1,laptop,laptop,MSI,102900,Core 7,Core Series 1,8,1TB 
 MSI Modern A15 AI F2HMG,laptop,laptop,MSI,79000,Ryzen 5,Ryzen,16,512GB SSD,512,AMD Radeon 740M Graphics,Shared,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
 MSI Modern A15 AI F2HMG,laptop,laptop,MSI,89000,Ryzen 7,Ryzen,16,512GB SSD,512,AMD Radeon 780M Graphics,Shared,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
 MSI Prestige 13 AI+ Ukiyoe Edition A2VMG,laptop,laptop,MSI,325000,Core Ultra 9,Ultra,32,2TB SSD,2048,Intel Arc 140V Graphics,Shared,13.3,0,0,https://www.ryans.com/category/all-laptop,Ryans
-MSI Thin 15 B13VE,laptop,laptop,MSI,105900,Core i5,13th (Intel),8,512GB SSD,512,Nvidia RTX 4050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
-MSI Vector 16 HX AI A2XWIG Series 2,laptop,laptop,MSI,449900,Core Ultra 9,Ultra,16,1TB SSD,1024,Nvidia RTX 5080 Graphics,16GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
+MSI Thin 15 B13VE,laptop,gaming_laptop,MSI,105900,Core i5,13th (Intel),8,512GB SSD,512,Nvidia RTX 4050 Graphics,6GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
+MSI Vector 16 HX AI A2XWIG Series 2,laptop,gaming_laptop,MSI,449900,Core Ultra 9,Ultra,16,1TB SSD,1024,Nvidia RTX 5080 Graphics,16GB,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
 MSI VenturePro 15 A2RWEG Series 2,laptop,laptop,MSI,148900,Core 5,Core Series 2,16,512GB SSD,512,Nvidia RTX 5050 Graphics,8GB,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Smart Flairedge,laptop,lightweight_laptop,,64500,Core i5,13th (Intel),8,512GB SSD,512,Intel Iris Xe Graphics,Shared,15.6,0,0,https://www.ryans.com/category/all-laptop,Ryans
 Smart Flairedge,laptop,lightweight_laptop,,59000,Core i5,12th (Intel),8,512GB SSD,512,Intel Iris Xe Graphics,Shared,16.0,0,0,https://www.ryans.com/category/all-laptop,Ryans
