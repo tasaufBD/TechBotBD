@@ -37,9 +37,13 @@ _MIN_STEM = 3  # shortest Bengali stem allowed to match an inflected word
 MAX_QUERY_CHARS = 1000  # longer input is truncated; real queries are far shorter
 
 
-def canonicalize(text: str) -> str:
-    """Unicode-level cleanup shared by every text-processing step."""
-    text = unicodedata.normalize("NFKC", text[:MAX_QUERY_CHARS])
+def canonicalize(text: str, *, limit: int | None = MAX_QUERY_CHARS) -> str:
+    """Unicode-level cleanup shared by every text-processing step.
+
+    ``limit`` truncates user input; pass ``None`` for text that is not user input, such
+    as a generated reply.
+    """
+    text = unicodedata.normalize("NFKC", text if limit is None else text[:limit])
     text = text.translate(_ZERO_WIDTH).translate(_BENGALI_DIGITS).lower()
     return text
 

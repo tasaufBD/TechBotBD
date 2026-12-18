@@ -67,6 +67,15 @@ class TestAmbiguity:
         assert 2 <= len(result.candidates) <= 5
         assert all("iphone" in c.name.lower() for c in result.candidates)
 
+    @pytest.mark.parametrize("text", ["dell", "samsung", "samsung galaxy", "lenovo ideapad"])
+    def test_a_brand_alone_never_picks_a_product(self, resolver, text):
+        result = resolver.resolve(text)
+        assert result.status == AMBIGUOUS
+        assert len(result.candidates) >= 2
+
+    def test_a_brand_plus_a_model_still_resolves(self, resolver):
+        assert resolver.resolve("apple macbook air").status == OK
+
     def test_unknown_text_is_missing(self, resolver):
         assert resolver.resolve("zzzz qqqq").status == MISSING
         assert resolver.resolve("").status == MISSING

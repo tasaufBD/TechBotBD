@@ -73,6 +73,13 @@ class ProductResolver:
             rows.sort(key=lambda p: p.price_bdt)
         self._groups = groups
         self._name_tokens = {key: frozenset(_NAME_TOKEN.findall(key)) for key in groups}
+        # Words that name a brand or product line. A fragment made only of these ("dell",
+        # "samsung galaxy") cannot identify one product.
+        self._brand_words = (
+            {str(b).lower() for b in catalog["brand"] if b}
+            | {b.lower() for b in lexicon.BRANDS}
+            | set(lexicon.MODEL_LINES)
+        )
 
     def resolve(self, text: str) -> Resolution:
         """Find the product ``text`` refers to. See the module docstring."""
@@ -102,7 +109,8 @@ class ProductResolver:
         best_score, best_coverage, best_precision, best_key = scored[0]
         exact = best_coverage == 1.0 and best_precision == 1.0
         close = [s for s in scored if s[0] >= best_score - TIE_MARGIN]
-        if exact or len(close) == 1:
+        names_a_model = any(t not in self._brand_words for t in core)
+        if exact or (len(close) == 1 and (names_a_model or len(scored) == 1)):
             rows = tuple(self._groups[best_key])
             return Resolution(OK, product=rows[0], variants=rows, query=query)
 
